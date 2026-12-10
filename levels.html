@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levels • Your little logic lab</title>
+  <link rel="stylesheet" href="shared/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <a href="homepage.html" class="logo">
+        <div class="logo-dot"></div>
+        Your little logic lab
+      </a>
+      <div class="badge-live">Levels</div>
+    </div>
+    <div class="header-right">
+      <button class="btn-theme" id="btn-theme" aria-label="Toggle dark mode" title="Toggle theme">☀️</button>
+    </div>
+  </header>
+
+  <main class="levels-main">
+    <section class="levels-hero">
+      <h1 class="levels-title">Levels</h1>
+      <p class="levels-subtitle">Guided challenges. Given inputs and target outputs, build the circuit that solves it.</p>
+    </section>
+
+    <section class="level-grid" id="level-grid">
+      <!-- Level cards will be rendered here -->
+    </section>
+
+    <section class="wisdom-section">
+      <div class="wisdom-card">
+        <div class="wisdom-title">A bit of wisdom</div>
+        Every computer starts with simple yes-or-no decisions. Just like these.
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div id="status-message">
+      <span class="status-dot"></span>
+      <span id="status-text">Select a level to begin</span>
+    </div>
+  </footer>
+
+  <script type="module" src="levels.js"></script>
+</body>
+</html>

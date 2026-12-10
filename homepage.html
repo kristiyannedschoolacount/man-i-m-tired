@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your little logic lab</title>
+  <link rel="stylesheet" href="shared/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <a href="homepage.html" class="logo">
+        <div class="logo-dot"></div>
+        Your little logic lab
+      </a>
+      <div class="badge-live">Welcome</div>
+    </div>
+    <div class="header-right">
+      <button class="btn-theme" id="btn-theme" aria-label="Toggle dark mode" title="Toggle theme">☀️</button>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="hero">
+      <h1 class="hero-title">Learn logic. Build circuits.</h1>
+      <p class="hero-subtitle">Start with the basics, then solve challenges. Every computer starts with simple yes-or-no decisions.</p>
+    </section>
+
+    <section class="modes">
+      <div class="mode-card" data-mode="playground">
+        <div class="mode-icon">
+          <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 20 L10 50 L25 50 Q45 35 25 20 Z" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <path d="M10 35 L25 35" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M35 35 L50 35" stroke="currentColor" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <h2 class="mode-title">Playground</h2>
+        <p class="mode-desc">Free-form sandbox. Drag gates, connect wires, experiment. No rules, no limits—just curiosity.</p>
+        <div class="mode-tags">
+          <span class="tag">AND</span>
+          <span class="tag">OR</span>
+          <span class="tag">NOT</span>
+          <span class="tag">XOR</span>
+          <span class="tag">NAND</span>
+          <span class="tag">NOR</span>
+        </div>
+        <button class="btn btn-primary" id="btn-playground">Open Playground</button>
+      </div>
+
+      <div class="mode-card" data-mode="levels">
+        <div class="mode-icon">
+          <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30 5 L55 20 L55 45 L30 60 L5 45 L5 20 Z" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <path d="M15 25 L30 35 L45 25" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <path d="M15 40 L30 30 L45 40" stroke="currentColor" stroke-width="2.5" fill="none"/>
+          </svg>
+        </div>
+        <h2 class="mode-title">Levels</h2>
+        <p class="mode-desc">Guided challenges. Given inputs and target outputs, build the circuit that solves it.</p>
+        <div class="mode-tags">
+          <span class="tag disabled">Basics</span>
+          <span class="tag disabled">Combining</span>
+          <span class="tag disabled">Advanced</span>
+        </div>
+        <button class="btn btn-secondary" id="btn-levels">Open Levels</button>
+      </div>
+    </section>
+
+    <section class="wisdom-section">
+      <div class="wisdom-card">
+        <div class="wisdom-title">A bit of wisdom</div>
+        Every computer starts with simple yes-or-no decisions. Just like these.
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div id="status-message">
+      <span class="status-dot"></span>
+      <span id="status-text">Ready to explore?</span>
+    </div>
+  </footer>
+
+  <script type="module" src="homepage.js"></script>
+</body>
+</html>
